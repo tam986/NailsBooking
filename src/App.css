@@ -1,0 +1,32 @@
+
+*{
+  box-sizing: border-box;
+
+}
+:root{
+    --primary--color:#FDF8F8;
+    --secondary--color:#EDE1D2;
+    --background-main-color:#FDF8F8;
+}
+.list-menu-hambuger{
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 16px 8px;
+}
+.list-menu-hambuger span{
+    font-size: 16px;
+    font-weight: 500;
+}
+.list-menu-hambuger:hover{
+    background-color: var(--secondary-color);
+    border-radius: 8px;
+}
+.list-menu-mobile{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+    padding: 16px 8px;
+}
